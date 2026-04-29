@@ -1,0 +1,4 @@
+Model,Accuracy,Loss,Control Prec,Control Rec,Control F1,Dysarthric Prec,Dysarthric Rec,Dysarthric F1,Macro F1,Weighted F1
+ResNet50,0.5569,3.4054,0.4695,0.9920,0.6373,0.9817,0.2757,0.4305,0.5339,0.5117
+EfficientNet-B0,0.5962,0.8599,0.4928,0.9777,0.6553,0.9605,0.3498,0.5128,0.5841,0.5687
+MobileNetV2,0.5869,1.5745,0.4868,0.9697,0.6482,0.9456,0.3395,0.4996,0.5739,0.5579

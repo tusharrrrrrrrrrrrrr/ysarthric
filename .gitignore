@@ -10,7 +10,8 @@ env/
 
 # Dataset & generated images (too large for GitHub)
 mel_spectrograms/
-outputs/
+outputs/**/*.pth
+outputs/saved_models/
 
 # Python cache
 __pycache__/
